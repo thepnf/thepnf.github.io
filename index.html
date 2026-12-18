@@ -42,39 +42,51 @@ h2{font-size:clamp(1.6rem,4vw,2.3rem)}
 .note{font-size:.9rem;color:var(--muted);margin-top:18px}
 footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 @media(max-width:560px){nav ul{gap:12px;font-size:.85rem}.hero{padding:48px 0}}
+<style>
+.photo{border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.photo img{display:block;width:100%;height:300px;object-fit:cover}
+.photo p{margin:0;padding:14px 18px;font-size:.95rem;color:var(--muted)}
+.photo strong{display:block;color:var(--text);font-family:Fraunces,Georgia,serif;font-size:1.1rem;margin-bottom:2px}
+.person{display:flex;gap:18px;align-items:flex-start}
+.avatar{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;background:var(--accent)}
+.person h3{margin:0 0 4px}
+.person .role{font-size:.85rem;font-weight:600;color:var(--accent-2);margin:0 0 10px}
+.person p{margin:0 0 10px;color:var(--muted)}
+@media(max-width:560px){.person{flex-direction:column}}
 </style>
-</head>
-<body>
-<header><div class="wrap"><nav>
-<a class="logo" href="#top">PN<span>F</span></a>
-<ul><li><a href="#about">About</a></li><li><a href="#programs">Programs</a></li><li><a href="#give">Give</a></li></ul>
-</nav></div></header>
 
-<main id="top">
-<div class="hero"><div class="wrap">
-<p class="eyebrow">The Precious Nwachinemere Foundation</p>
-<h1>Nourishing today. Educating for tomorrow.</h1>
-<p>We feed and educate trauma victims in Kenya, and we make life-changing professional development courses affordable for African graduates.</p>
-<a class="btn" href="#give">Support our work</a><a class="btn alt" href="#programs">See our programs</a>
-</div></div>
-
-<section id="about"><div class="wrap">
-<p class="eyebrow">Our mission</p>
-<h2>Every person deserves a meal, a classroom and a chance.</h2>
-<p style="max-width:62ch;color:var(--muted)">Trauma can take away a child’s safety, appetite and future. Talent, too, can stall when a good graduate cannot afford the next course. The Precious Nwachinemere Foundation steps into both gaps. Every gift goes toward feeding and educating those who have survived trauma in Kenya, and toward subsidizing professional development for young African professionals.</p>
+<section id="impact"><div class="wrap">
+<p class="eyebrow">Our impact</p>
+<h2>Small moments, lasting change</h2>
+<p style="max-width:62ch;color:var(--muted)">Behind every gift is a child with a story, a meal on the table and a reason to hope again. Here are some of the young people your support reaches.</p>
+<div class="grid">
+<div class="photo"><img src="photo1.jpg" alt="Children supported by the foundation"><p><strong>A table full of hope</strong>Nourishing meals give healing a place to begin.</p></div>
+<div class="photo"><img src="photo2.jpg" alt="Children supported by the foundation"><p><strong>Learning to dream again</strong>Back in the classroom, with new confidence and big plans.</p></div>
+<div class="photo"><img src="photo3.jpg" alt="Children supported by the foundation"><p><strong>Brighter days ahead</strong>Every smile is a reminder of why we do this work.</p></div>
+</div>
 </div></section>
 
-<section id="programs" class="band"><div class="wrap">
-<p class="eyebrow">What we do</p>
-<h2>Three ways your gift creates change</h2>
+<section id="about-us" class="band"><div class="wrap">
+<p class="eyebrow">About us</p>
+<h2>The people behind the mission</h2>
 <div class="grid">
-<div class="card"><div class="ic">🍲</div><h3>Feeding</h3><p>Regular, nourishing meals for trauma victims in Kenya, because healing and learning begin with a full stomach.</p></div>
-<div class="card"><div class="ic">📚</div><h3>Education</h3><p>Support for school fees, learning materials and a steady path back into the classroom for children and young people who have been through trauma.</p></div>
-<div class="card"><div class="ic">🎓</div><h3>Career growth</h3><p>Subsidized, life-changing professional development courses that help African graduates gain skills, confidence and opportunity.</p></div>
-</div></div></section>
-
-<section><div class="wrap">
-<p class="quote">“Hope is practical. It looks like a meal, a school desk and a first chance at a career.”</p>
+<div class="card person">
+<img class="avatar" src="urenna.jpg" alt="Urenna Onyewuchi, Ph.D.">
+<div>
+<h3>Urenna Onyewuchi, Ph.D.</h3>
+<p class="role">Electrical engineer · IEEE leader · Founder, A Professional Africa</p>
+<p>Dr. Onyewuchi is the owner and director of the A Professional Africa platform and a pioneer of the IEEE PES/IAS PowerAfrica Conference, which grew under her leadership into a leading annual forum on electrification across the continent.</p>
+<p>A tireless champion of girls and women in engineering, she created the conference’s Women in Power session and coaches young girls into STEM. She holds a Ph.D. in electrical engineering from Georgia Tech.</p>
+</div></div>
+<div class="card person">
+<img class="avatar" src="daisy.jpg" alt="Daisy Wagati">
+<div>
+<h3>Daisy Wagati</h3>
+<p class="role">Economist · Data science professional</p>
+<p>Daisy holds a bachelor’s degree in Economics and is building her expertise in data science, using evidence to guide better decisions. She has worked with the County Government of Nyeri on data analysis, public participation and budget reporting, and is a member of the Young AI Leaders Community.</p>
+<p>She is passionate about making sure that trauma survivors in Kenya are fed, supported and back in school, and that talented African graduates can reach the training that opens doors.</p>
+</div></div>
+</div>
 </div></section>
 
 <section id="give" class="band"><div class="wrap">
